@@ -1,0 +1,540 @@
+/* ===== FENÊTRE APPAREILS INTELLIGENTS - STYLE SPÉCIFIQUE ===== */
+/*
+.appareils-root {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -fx-font-family: "Segoe UI", system-ui, sans-serif;
+    -fx-padding: 0;
+}
+
+
+.appareils-header {
+    -fx-background-color: rgba(255, 255, 255, 0.98);
+    -fx-backdrop-filter: blur(40px);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 30, 0, 0, 10);
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-width: 0 0 1px 0;
+    -fx-padding: 25px 35px;
+}
+
+.appareils-title {
+    -fx-font-size: 32px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #0f172a;
+    -fx-letter-spacing: -0.8px;
+}
+
+
+.appareil-card-premium {
+    -fx-background-color: rgba(255, 255, 255, 0.98);
+    -fx-backdrop-filter: blur(40px);
+    -fx-background-radius: 24px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 40, 0, 0, 15);
+    -fx-border-radius: 24px;
+    -fx-border-color: rgba(255, 255, 255, 0.4);
+    -fx-border-width: 1px;
+    -fx-padding: 28px;
+    -fx-pref-width: 320px;
+    -fx-pref-height: 240px;
+    -fx-cursor: hand;
+    -fx-transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.appareil-card-premium:hover {
+    -fx-translate-y: -10px;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.3), 50, 0, 0, 25);
+    -fx-border-color: rgba(99, 102, 241, 0.5);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.action-btn-premium {
+    -fx-background-color: #f8fafc;
+    -fx-text-fill: #475569;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 12px;
+    -fx-padding: 12px 20px;
+    -fx-font-weight: 700;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 6, 0, 1, 2);
+}
+
+.action-btn-premium:hover {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #6366f1;
+    -fx-border-color: #c7d2fe;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.2), 10, 0, 2, 4);
+    -fx-translate-y: -1px;
+}
+
+.icon-btn-premium {
+    -fx-background-color: transparent;
+    -fx-text-fill: #64748b;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 12px;
+    -fx-padding: 12px 20px;
+    -fx-font-weight: 600;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+}
+
+.icon-btn-premium:hover {
+    -fx-background-color: rgba(99, 102, 241, 0.1);
+    -fx-text-fill: #6366f1;
+    -fx-border-color: #c7d2fe;
+}
+
+
+.appareils-footer {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-backdrop-filter: blur(40px);
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-width: 1px 0 0 0;
+    -fx-padding: 25px 35px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 25, 0, 0, -8);
+    -fx-spacing: 20px;
+    -fx-alignment: center;
+}
+
+.primary-btn-large {
+    -fx-background-color: linear-gradient(135deg, #6366f1, #8b5cf6);
+    -fx-text-fill: #ffffff;
+    -fx-background-radius: 16px;
+    -fx-border-radius: 16px;
+    -fx-padding: 16px 32px;
+    -fx-font-weight: 800;
+    -fx-font-size: 15px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.4), 20, 0, 4, 8);
+}
+
+.primary-btn-large:hover {
+    -fx-background-color: linear-gradient(135deg, #4f46e5, #7c3aed);
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.6), 25, 0, 6, 12);
+    -fx-translate-y: -2px;
+}
+
+.secondary-btn-large {
+    -fx-background-color: transparent;
+    -fx-text-fill: #64748b;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 16px;
+    -fx-border-width: 2px;
+    -fx-padding: 16px 32px;
+    -fx-font-weight: 700;
+    -fx-font-size: 15px;
+    -fx-cursor: hand;
+}
+
+.secondary-btn-large:hover {
+    -fx-background-color: #f8fafc;
+    -fx-text-fill: #6366f1;
+    -fx-border-color: #c7d2fe;
+}
+
+
+.filter-button {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 14px;
+    -fx-padding: 12px 20px;
+    -fx-font-weight: 700;
+    -fx-font-size: 13px;
+    -fx-text-fill: #475569;
+    -fx-cursor: hand;
+}
+
+.filter-button:selected {
+    -fx-background-color: linear-gradient(135deg, #6366f1, #8b5cf6);
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #6366f1;
+}
+
+
+.search-field {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 16px;
+    -fx-border-radius: 16px;
+    -fx-border-color: #e2e8f0;
+    -fx-padding: 14px 20px;
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+}
+
+.search-field:focused {
+    -fx-border-color: #6366f1;
+    -fx-background-color: #ffffff;
+}*/
+/* appareils-window.css - Styles Modernes pour Gestion des Appareils */
+
+/* ===== RACINE PRINCIPALE ===== */
+.appareils-root {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -fx-font-family: 'Segoe UI', Arial, sans-serif;
+    -fx-padding: 0;
+}
+
+/* ===== HEADER MODERNE ===== */
+.appareils-header {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-backdrop-filter: blur(20px);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 25, 0, 0, 8);
+    -fx-padding: 20px 30px;
+    -fx-border-color: rgba(255, 255, 255, 0.15);
+    -fx-border-width: 0 0 1px 0;
+}
+
+.appareils-main-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #0f172a;
+    -fx-letter-spacing: -0.5px;
+}
+
+.appareils-sub-title {
+    -fx-font-size: 14px;
+    -fx-text-fill: #64748b;
+}
+
+/* ===== CHAMP DE RECHERCHE ===== */
+.search-field {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 16px;
+    -fx-border-radius: 16px;
+    -fx-border-color: #e2e8f0;
+    -fx-padding: 14px 20px;
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+    -fx-pref-width: 280px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 8, 0, 2, 4);
+}
+
+.search-field:focused {
+    -fx-border-color: #3b82f6;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.2), 12, 0, 0, 4);
+}
+
+/* ===== FILTRES RAPIDES ===== */
+.filter-button {
+    -fx-background-color: #f1f5f9;
+    -fx-text-fill: #475569;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-padding: 10px 20px;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-cursor: hand;
+    -fx-border-color: transparent;
+    -fx-border-width: 2px;
+}
+
+.filter-button:hover {
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: #0f172a;
+}
+
+.filter-button:selected {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.3), 8, 0, 0, 2);
+}
+
+/* ===== GRILLE DES APPAREILS ===== */
+.appareils-grid {
+    -fx-background-color: transparent;
+    -fx-padding: 20px;
+    -fx-hgap: 25px;
+    -fx-vgap: 25px;
+}
+
+.modern-scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.modern-scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.modern-scroll-pane .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 12px;
+}
+
+.modern-scroll-pane .scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+    -fx-background-radius: 6px;
+}
+
+.modern-scroll-pane .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+/* ===== CARTE APPAREIL ===== */
+.appareil-card {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-background-radius: 24px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 30, 0, 0, 12);
+    -fx-border-radius: 24px;
+    -fx-border-color: rgba(255, 255, 255, 0.25);
+    -fx-border-width: 1px;
+    -fx-padding: 25px;
+    -fx-pref-width: 300px;
+    -fx-pref-height: 220px;
+    -fx-cursor: hand;
+}
+
+.appareil-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 40, 0, 0, 16);
+    -fx-translate-y: -4px;
+    -fx-border-color: rgba(59, 130, 246, 0.3);
+}
+
+/* Icône de l'appareil */
+.appareil-icon {
+    -fx-font-size: 32px;
+    -fx-padding: 12px;
+    -fx-background-color: rgba(59, 130, 246, 0.1);
+    -fx-background-radius: 16px;
+    -fx-border-radius: 16px;
+    -fx-border-color: rgba(59, 130, 246, 0.2);
+    -fx-border-width: 1px;
+}
+
+/* Informations de l'appareil */
+.appareil-nom {
+    -fx-font-size: 18px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #0f172a;
+    -fx-letter-spacing: -0.2px;
+}
+
+.appareil-piece {
+    -fx-font-size: 13px;
+    -fx-text-fill: #64748b;
+    -fx-font-weight: 500;
+}
+
+.appareil-details {
+    -fx-font-size: 13px;
+    -fx-text-fill: #475569;
+    -fx-font-weight: 500;
+    -fx-wrap-text: true;
+}
+
+/* ===== STATUT DES APPAREILS ===== */
+.statut-actif {
+    -fx-text-fill: #10b981;
+    -fx-font-weight: 800;
+    -fx-font-size: 14px;
+    -fx-padding: 6px 14px;
+    -fx-background-color: rgba(16, 185, 129, 0.1);
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-border-color: rgba(16, 185, 129, 0.3);
+    -fx-border-width: 1px;
+}
+
+.statut-inactif {
+    -fx-text-fill: #ef4444;
+    -fx-font-weight: 800;
+    -fx-font-size: 14px;
+    -fx-padding: 6px 14px;
+    -fx-background-color: rgba(239, 68, 68, 0.1);
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-border-color: rgba(239, 68, 68, 0.3);
+    -fx-border-width: 1px;
+}
+
+/* ===== BOUTONS D'ACTION ===== */
+.action-button-small {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-padding: 10px 18px;
+    -fx-font-weight: 700;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.3), 6, 0, 0, 2);
+}
+
+.action-button-small:hover {
+    -fx-background-color: #2563eb;
+    -fx-effect: dropshadow(gaussian, rgba(59, 130, 246, 0.4), 8, 0, 0, 3);
+}
+
+.action-button-small:pressed {
+    -fx-background-color: #1d4ed8;
+    -fx-translate-y: 1px;
+}
+
+.icon-button {
+    -fx-background-color: #f1f5f9;
+    -fx-text-fill: #475569;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-padding: 10px 16px;
+    -fx-font-weight: 600;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1px;
+}
+
+.icon-button:hover {
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: #0f172a;
+}
+
+/* ===== FOOTER ===== */
+.window-footer {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-backdrop-filter: blur(20px);
+    -fx-padding: 20px 30px;
+    -fx-border-color: rgba(255, 255, 255, 0.15);
+    -fx-border-width: 1px 0 0 0;
+}
+
+.primary-button {
+    -fx-background-color: #10b981;
+    -fx-text-fill: white;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-padding: 12px 24px;
+    -fx-font-weight: 700;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(16, 185, 129, 0.3), 8, 0, 0, 3);
+}
+
+.primary-button:hover {
+    -fx-background-color: #059669;
+    -fx-effect: dropshadow(gaussian, rgba(16, 185, 129, 0.4), 10, 0, 0, 4);
+}
+
+.secondary-button {
+    -fx-background-color: #f1f5f9;
+    -fx-text-fill: #475569;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-padding: 12px 24px;
+    -fx-font-weight: 600;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1px;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: #0f172a;
+}
+
+/* ===== DIALOGS DE CONFIGURATION ===== */
+.dialog-pane {
+    -fx-background-color: white;
+    -fx-background-radius: 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 20, 0, 0, 8);
+}
+
+.config-section {
+    -fx-spacing: 15px;
+    -fx-padding: 20px;
+}
+
+.config-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #374151;
+}
+
+/* Spinners modernes */
+.spinner {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-color: #e2e8f0;
+}
+
+.spinner .increment-arrow-button,
+.spinner .decrement-arrow-button {
+    -fx-background-color: #e2e8f0;
+    -fx-background-radius: 4px;
+}
+
+.spinner .increment-arrow-button:hover,
+.spinner .decrement-arrow-button:hover {
+    -fx-background-color: #cbd5e1;
+}
+
+/* Combobox modernes */
+.combo-box {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-color: #e2e8f0;
+    -fx-padding: 8px 12px;
+}
+
+.combo-box:hover {
+    -fx-border-color: #cbd5e1;
+}
+
+.combo-box:focused {
+    -fx-border-color: #3b82f6;
+}
+
+/* Checkbox moderne */
+.check-box {
+    -fx-text-fill: #374151;
+    -fx-font-weight: 500;
+}
+
+.check-box .box {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 4px;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: #3b82f6;
+}
+
+/* ===== ALERTES ===== */
+.alert {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 20, 0, 0, 6);
+}
+
+.alert .button-bar .button {
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-font-weight: 600;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+    from { -fx-opacity: 0; -fx-translate-y: 10px; }
+    to { -fx-opacity: 1; -fx-translate-y: 0px; }
+}
+
+.appareil-card {
+    -fx-animation: fadeIn 0.3s ease-out;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1200px) {
+    .appareil-card {
+        -fx-pref-width: 280px;
+    }
+}
+
+@media (max-width: 768px) {
+    .appareil-card {
+        -fx-pref-width: 100%;
+    }
+}

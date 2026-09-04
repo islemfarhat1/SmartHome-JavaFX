@@ -1,0 +1,60 @@
+/* ressources/connexion.css */
+.text-field, .password-field {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 8;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 8;
+    -fx-border-width: 1.5;
+    -fx-padding: 12 15;
+    -fx-font-size: 14px;
+    -fx-pref-width: 300px;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2;
+    -fx-background-color: white;
+}
+
+.button {
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5, 0, 0, 2);
+}
+
+.button:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 8, 0, 0, 3);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.hyperlink {
+    -fx-border-color: transparent;
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+
+.hyperlink:hover {
+    -fx-font-weight: bold;
+}
+
+.radio-button {
+    -fx-font-size: 14;
+    -fx-text-fill: #2c3e50;
+}
+
+.radio-button .radio {
+    -fx-border-width: 2px;
+    -fx-border-color: #bdc3c7;
+    -fx-background-color: white;
+    -fx-border-radius: 100%;
+    -fx-background-radius: 100%;
+}
+
+.radio-button:selected .radio {
+    -fx-border-color: #3498db;
+}
+
+.radio-button:selected .radio .dot {
+    -fx-background-color: #3498db;
+    -fx-background-radius: 100%;
+}
